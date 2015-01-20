@@ -1,1 +1,1 @@
-Welcome to the BrickBuilder wiki!
+A game where you play the reverse role in a brick breaker. Instead of bouncing a ball and breaking bricks. You control units and build/defend the bricks from the tyranny of the paddle and ball. 
